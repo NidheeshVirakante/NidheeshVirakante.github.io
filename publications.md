@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default_modified
 title: Publications | Nidheesh V
 description: Journal Articles and Conference Proceedings
 ---
