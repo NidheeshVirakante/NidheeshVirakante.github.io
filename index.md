@@ -8,7 +8,7 @@ profile_image: /Nidheesh.jpg
 # About Me
 
 <div class="about-grid">
-  <img src="/Nidheesh.jpg" alt="Nidheesh V" />
+  <img src="/Nidheesh.jpg" alt="Nidheesh Virakante" />
   <div>
     <p>I am a Ph.D. researcher in Mechanical Engineering at the <a href="https://www.iitb.ac.in/">Indian Institute of Technology Bombay (IITB)</a>.</p>
     <p>I am part of the <a href="https://www.me.iitb.ac.in/~a_jain/">Materials Research Lab (MRL)</a>, where we use computational methods to predict and understand thermal energy transport in materials using ab-initio methods.</p>
