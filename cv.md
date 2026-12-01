@@ -1,8 +1,10 @@
 ---
 layout: default_modified
-title: CV
+title: CV | Nidheesh Virakante
 permalink: /cv.html
+description: Curriculum Vitae
 ---
+
 
 # Curriculum Vitae
 
