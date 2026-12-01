@@ -47,12 +47,7 @@
     <!-- ===== HEADER ===== -->
     <!-- The header contains no <h1>: each page's own content supplies the single H1. -->
     <header class="page-header{% unless is_home %} page-header--compact{% endunless %}" role="banner">
-      {% if is_home %}
-        {% assign photo = page.profile_image | default: site.profile_image %}
-        {% if photo %}
-          <img class="profile-photo" src="{{ photo | relative_url }}" alt="Portrait of {{ site.title }}" />
-        {% endif %}
-      {% endif %}
+
 
       <p class="project-name">{{ site.title | default: site.github.repository_name }}</p>
       <p class="project-tagline">{{ site.description | default: site.github.project_tagline }}</p>
