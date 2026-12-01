@@ -1,6 +1,6 @@
 ---
 layout: default_modified
-title: Research | Nidheesh V
+title: Research | Nidheesh Virakante
 description: A Brief Description of Ongoing Research Works
 ---
 
