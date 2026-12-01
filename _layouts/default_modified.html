@@ -120,11 +120,20 @@
     <!-- ===== FOOTER (also the target of the "Contact" nav link) ===== -->
     <footer class="site-footer" id="contact">
       <div class="footer-inner">
-        <span class="site-footer-credits">
+        <p class="footer-affiliation">
+          Materials Research Lab, Department of Mechanical Engineering<br>
+          Indian Institute of Technology Bombay, Powai, Mumbai 400076, India
+        </p>
+        <p class="site-footer-credits">
           <a href="mailto:{{ site.email | default: 'nidheesh.virakante@gmail.com' }}">{{ site.email | default: 'nidheesh.virakante@gmail.com' }}</a>
           <span class="footer-sep" aria-hidden="true">·</span>
-          <span class="site-footer-updated">Last updated {{ site.time | date: "%B %Y" }}</span>
-        </span>
+          <a href="https://orcid.org/{{ site.orcid_id }}" target="_blank" rel="noopener noreferrer">ORCID</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://github.com/{{ site.social_links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
+        <p class="site-footer-updated">Last updated {{ site.time | date: "%B %Y" }}</p>
       </div>
     </footer>
   </body>
