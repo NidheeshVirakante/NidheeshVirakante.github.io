@@ -17,4 +17,3 @@ profile_image: /Nidheesh.jpg
 </div>
 
 
-[nidheesh.virakante@gmail.com](mailto:nidheesh.virakante@gmail.com)
