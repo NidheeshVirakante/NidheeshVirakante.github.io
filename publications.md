@@ -5,6 +5,7 @@ description: Journal Articles and Conference Proceedings
 permalink: /publications.html
 ---
 
+
 # Publications
 
 <p class="pub-intro">Also listed on {% if site.scholar_id %}<a href="https://scholar.google.com/citations?user={{ site.scholar_id }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>{% endif %}{% if site.scholar_id and site.orcid_id %} and {% endif %}{% if site.orcid_id %}<a href="https://orcid.org/{{ site.orcid_id }}" target="_blank" rel="noopener noreferrer">ORCID</a>{% endif %}.</p>
@@ -21,7 +22,7 @@ permalink: /publications.html
 {%- elsif p.arxiv != blank -%}{%- capture main -%}https://arxiv.org/abs/{{ p.arxiv }}{%- endcapture -%}
 {%- elsif p.pdf != blank -%}{%- assign main = p.pdf | relative_url -%}
 {%- endif -%}
-<article class="pub-item">
+<article class="pub-item"><span class="pub-num">{{ forloop.rindex }}.</span><div class="pub-body">
 <h3 class="pub-title">{%- if main != "" -%}<a href="{{ main }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a>{%- else -%}{{ p.title }}{%- endif -%}</h3>
 {%- if p.authors != blank -%}<p class="pub-authors">{{ p.authors | replace: "N. Virakante", "<strong>N. Virakante</strong>" }}</p>{%- endif -%}
 {%- if p.venue != blank or p.year or p.note != blank or p.status != blank -%}
@@ -33,6 +34,11 @@ permalink: /publications.html
 {%- if p.arxiv != blank -%}<a href="https://arxiv.org/abs/{{ p.arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="arXiv page for {{ p.title | strip_html | escape }}">arXiv</a>{%- endif -%}
 {%- if p.pdf != blank -%}<a href="{{ p.pdf | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="PDF of {{ p.title | strip_html | escape }}">PDF</a>{%- endif -%}
 </p>
+{%- endif -%}
+</div></article>
+{%- endfor -%}
+{%- endif -%}
+{%- endfor -%}
 {%- endif -%}
 </article>
 {%- endfor -%}
