@@ -39,8 +39,3 @@ permalink: /publications.html
 {%- endfor -%}
 {%- endif -%}
 {%- endfor -%}
-{%- endif -%}
-</article>
-{%- endfor -%}
-{%- endif -%}
-{%- endfor -%}
