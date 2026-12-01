@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default_modified
 title: Nidheesh V
 description: Ph.D. Researcher · Mechanical Engineering · IIT Bombay
 profile_image: /Nidheesh.jpg
