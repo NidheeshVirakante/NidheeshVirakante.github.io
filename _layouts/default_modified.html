@@ -108,7 +108,7 @@
       <a href="{{ '/' | relative_url }}"{% if is_home %} aria-current="page"{% endif %}>Home</a>
       <a href="{{ '/research.html' | relative_url }}"{% if page.url == '/research.html' %} aria-current="page"{% endif %}>Research</a>
       <a href="{{ '/publications.html' | relative_url }}"{% if page.url == '/publications.html' %} aria-current="page"{% endif %}>Publications</a>
-      <a href="{{ site.cv_url | default: '/cv.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV</a>
+      <a href="{{ '/cv.html' | relative_url }}"{% if page.url == '/cv.html' %} aria-current="page"{% endif %}>CV</a>
       <a href="#contact">Contact</a>
     </nav>
 
