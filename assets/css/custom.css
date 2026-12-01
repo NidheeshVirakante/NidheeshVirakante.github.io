@@ -517,3 +517,44 @@ html {
 .research-footer .divider {
     color: #c0d6d6;
 }
+
+
+/* Append to assets/custom.css */
+
+.pub-list {
+  padding-left: 1.75rem;
+}
+.pub-list li {
+  margin-bottom: 1.1rem;
+  line-height: 1.5;
+}
+.pub-title {
+  font-weight: 700;
+}
+.pub-authors {
+  color: #444;
+}
+.pub-tag {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0 0.5rem;
+  font-size: 0.8rem;
+  border: 1px solid #157878;
+  border-radius: 999px;
+  color: #157878;
+  white-space: nowrap;
+}
+.pub-links a {
+  display: inline-block;
+  margin: 0.25rem 0.5rem 0 0;
+  padding: 0 0.6rem;
+  font-size: 0.85rem;
+  border: 1px solid #157878;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.pub-links a:hover,
+.pub-links a:focus-visible {
+  background: #157878;
+  color: #fff;
+}
