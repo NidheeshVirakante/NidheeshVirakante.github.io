@@ -1,6 +1,6 @@
 ---
 layout: default_modified
-title: Nidheesh V
+title: Nidheesh Virakante
 description: Ph.D. Researcher · Mechanical Engineering · IIT Bombay
 profile_image: /Nidheesh.jpg
 ---
