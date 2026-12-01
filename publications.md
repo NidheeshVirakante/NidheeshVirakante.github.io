@@ -1,6 +1,6 @@
 ---
 layout: default_modified
-title: Publications | Nidheesh V
+title: Publications | Nidheesh Virakante
 description: Journal Articles and Conference Proceedings
 ---
 
