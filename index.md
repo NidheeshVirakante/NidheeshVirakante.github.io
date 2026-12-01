@@ -16,9 +16,5 @@ profile_image: /Nidheesh.jpg
   </div>
 </div>
 
-## Important Links
-
-1. [Ongoing Research Works](/research.html)
-2. [Curriculum Vitae](/cv.pdf)
 
 [nidheesh.virakante@gmail.com](mailto:nidheesh.virakante@gmail.com)
