@@ -317,6 +317,13 @@ body {
     margin-top: 2rem;
 }
 
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+}
+
 /* ===== Responsive Design ===== */
 @media (max-width: 768px) {
     .page-header {
