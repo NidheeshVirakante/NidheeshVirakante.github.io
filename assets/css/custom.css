@@ -519,36 +519,75 @@ html {
 }
 
 
-/* Append to assets/custom.css */
+/* Append to assets/custom.css.
+   If you added the earlier .pub-list / .pub-* rules, delete them first and use this block instead. */
 
-.pub-list {
-  padding-left: 1.75rem;
+.pub-intro {
+  margin-bottom: 1.5rem;
 }
-.pub-list li {
-  margin-bottom: 1.1rem;
+
+.pub-heading {
+  margin-top: 2rem;
+}
+
+/* One card per publication */
+.pub-item {
+  margin: 0 0 1rem;
+  padding: 0.85rem 1.1rem;
+  background: #f6fafa;
+  border: 1px solid #dbe8e8;
+  border-left: 4px solid #157878;
+  border-radius: 6px;
+}
+
+.pub-item .pub-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+.pub-item .pub-title a {
+  color: #157878;
+  text-decoration: none;
+}
+.pub-item .pub-title a:hover,
+.pub-item .pub-title a:focus-visible {
+  text-decoration: underline;
+}
+
+.pub-item p {
+  margin: 0 0 0.3rem;
   line-height: 1.5;
 }
-.pub-title {
-  font-weight: 700;
-}
 .pub-authors {
-  color: #444;
+  color: #333;
 }
+.pub-venue {
+  color: #555;
+  font-size: 0.95rem;
+}
+
 .pub-tag {
   display: inline-block;
   margin-left: 0.5rem;
   padding: 0 0.5rem;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   border: 1px solid #157878;
   border-radius: 999px;
   color: #157878;
   white-space: nowrap;
 }
+
+/* Link buttons: DOI / arXiv / PDF */
+.pub-item .pub-links {
+  margin: 0.45rem 0 0;
+}
 .pub-links a {
   display: inline-block;
-  margin: 0.25rem 0.5rem 0 0;
-  padding: 0 0.6rem;
+  margin: 0 0.5rem 0.25rem 0;
+  padding: 0.1rem 0.7rem;
   font-size: 0.85rem;
+  font-weight: 700;
+  color: #157878;
   border: 1px solid #157878;
   border-radius: 4px;
   text-decoration: none;
@@ -557,4 +596,10 @@ html {
 .pub-links a:focus-visible {
   background: #157878;
   color: #fff;
+}
+
+@media (max-width: 600px) {
+  .pub-item {
+    padding: 0.7rem 0.85rem;
+  }
 }
