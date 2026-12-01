@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default_modified
 title: Research | Nidheesh V
 description: A Brief Description of Ongoing Research Works
 ---
