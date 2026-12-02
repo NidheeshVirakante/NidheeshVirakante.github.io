@@ -15,7 +15,7 @@ permalink: /research.html
 
 <figure class="research-figure">
 <img src="{{ '/Diatomic_chain.gif' | relative_url }}" alt="Animation of atoms vibrating in a diatomic chain, illustrating phonons" loading="lazy">
-<figcaption>Animation of atoms vibrating in a diatomic chain, illustrating phonons [Source: <a href="https://en.wikipedia.org/wiki/Phonon" target="_blank" rel="noopener noreferrer">Wikipedia]</a>.</figcaption>
+<figcaption>Atoms vibrating in a diatomic chain, illustrating phonons [Source: <a href="https://en.wikipedia.org/wiki/Phonon" target="_blank" rel="noopener noreferrer">Wikipedia]</a>.</figcaption>
 </figure>
 
 <div class="topic-grid" id="topics">
