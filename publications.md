@@ -20,7 +20,7 @@ permalink: /publications.html
 {%- assign main = "" -%}
 {%- if p.doi != blank -%}{%- capture main -%}https://doi.org/{{ p.doi }}{%- endcapture -%}
 {%- elsif p.arxiv != blank -%}{%- capture main -%}https://arxiv.org/abs/{{ p.arxiv }}{%- endcapture -%}
-{%- elsif p.pdf != blank -%}{%- assign main = p.pdf | relative_url -%}
+{%- elsif p.pdf != blank -%}{%- capture main -%}{{ '/pdf.html' | relative_url }}?f={{ p.pdf | remove_first: '/' | url_encode }}{%- endcapture -%}
 {%- endif -%}
 <article class="pub-item"><span class="pub-num">{{ forloop.rindex }}.</span><div class="pub-body">
 <h3 class="pub-title">{%- if main != "" -%}<a href="{{ main }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a>{%- else -%}{{ p.title }}{%- endif -%}</h3>
@@ -32,7 +32,7 @@ permalink: /publications.html
 <p class="pub-links">
 {%- if p.doi != blank -%}<a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener noreferrer" aria-label="DOI for {{ p.title | strip_html | escape }}">DOI</a>{%- endif -%}
 {%- if p.arxiv != blank -%}<a href="https://arxiv.org/abs/{{ p.arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="arXiv page for {{ p.title | strip_html | escape }}">arXiv</a>{%- endif -%}
-{%- if p.pdf != blank -%}<a href="{{ p.pdf | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="PDF of {{ p.title | strip_html | escape }}">PDF</a>{%- endif -%}
+{%- if p.pdf != blank -%}<a href="{{ '/pdf.html' | relative_url }}?f={{ p.pdf | remove_first: '/' | url_encode }}" aria-label="PDF of {{ p.title | strip_html | escape }}">PDF</a>{%- endif -%}
 </p>
 {%- endif -%}
 </div></article>
