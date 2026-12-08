@@ -1,7 +1,8 @@
 # _data/publications.yml
 # One entry per paper. Keep entries newest-first within each type.
 # type: journal | conference | preparation
-# Optional fields: authors, venue, year, doi, pdf, note, status
+# Optional fields: authors, venue, year, doi, pdf, pdf_title, note, status
+# pdf_title = heading shown when the PDF opens on the site (defaults to title)
 # Any field left empty (or removed) is simply not shown on the page.
 # Source: Google Scholar profile (author list order as shown there).
 # Fill in every "TODO" before publishing.
