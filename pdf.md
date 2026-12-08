@@ -37,7 +37,17 @@ sitemap: false
   dl.href = url; dl.hidden = false;
   document.getElementById('pdf-fallback').href = url;
 
-  var label = name.replace(/\.pdf$/i, '').replace(/[_]+/g, ' ');
+  // Titles come from _data/publications.yaml (pdf_title if set, otherwise title).
+  var titles = {
+{%- for p in site.data.publications -%}
+{%- if p.pdf != blank -%}
+{%- assign shown = p.pdf_title | default: p.title %}
+    {{ p.pdf | remove_first: '/' | jsonify }}: {{ shown | jsonify }},
+{%- endif -%}
+{%- endfor %}
+    {{ 'cv.pdf' | jsonify }}: "Curriculum Vitae"
+  };
+  var label = titles[name] || name.replace(/\.pdf$/i, '').replace(/[_]+/g, ' ');
   document.getElementById('pdf-title').textContent = label;
   document.title = label + ' | PDF';
 
