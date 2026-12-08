@@ -14,7 +14,7 @@
   authors: "A. Jain, R. Kumar, J. Thoudam, N. Virakante"
   venue: "Journal of Applied Physics 140 (8)"
   year: 2026
-  doi: ""   # TODO: add from the AIP page (e.g. 10.1063/...)
+  doi: "10.1063/5.0348402"   # TODO: add from the AIP page (e.g. 10.1063/...)
 
 - type: journal
   title: "Ultralow lattice thermal conductivity in Tl-based chalcogenides via rattling-driven phonon localization"
@@ -30,7 +30,7 @@
   authors: "N. Rajput, N. Virakante, H. L. Kagdada, A. Jain"
   venue: "Computational Materials Science 268, 114648"
   year: 2026
-  doi: ""   # TODO: add from the Elsevier page
+  doi: "10.1016/j.commatsci.2026.114648"   # TODO: add from the Elsevier page
 
 - type: journal
   title: "Revisiting thermal transport in ThO₂ using higher-order thermal transport physics"
@@ -47,7 +47,7 @@
   year: 2025
   note: "Tutorial review"
   pdf: "/JIISC_2025.pdf"
-  doi: ""   # TODO: add the journal DOI if you have it
+  doi: "10.1007/s41745-025-00487-3"   # TODO: add the journal DOI if you have it
 
 # ---------------- Conference proceedings ----------------
 
