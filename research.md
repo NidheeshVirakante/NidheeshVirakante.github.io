@@ -11,7 +11,7 @@ permalink: /research.html
 {::nomarkdown}
 <p class="research-intro">I use atomistic simulations (lattice dynamics and molecular dynamics) to study phonon-mediated thermal energy transport in materials for energy applications. Phonons, the quantized lattice vibrations, are the dominant heat carriers in non-metallic crystalline materials.</p>
 
-<p class="research-links"><a href="{{ '/JIISC_2025.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Read our review paper (PDF)</a></p>
+<p class="research-links"><a href="{{ '/pdf.html' | relative_url }}?f=JIISC_2025.pdf">Read our review paper (PDF)</a></p>
 
 <figure class="research-figure">
 <img src="{{ '/Diatomic_chain.gif' | relative_url }}" alt="Animation of atoms vibrating in a diatomic chain, illustrating phonons" loading="lazy">
@@ -54,7 +54,7 @@ permalink: /research.html
 <img src="{{ '/cms2025.PNG' | relative_url }}" alt="Key figure from the 2025 Computational Materials Science paper on ThO₂" loading="lazy">
 <p class="project-links">
 <a href="https://doi.org/10.1016/j.commatsci.2025.113882" target="_blank" rel="noopener noreferrer">DOI</a>
-<a href="{{ '/CompMatSci_2025.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+<a href="{{ '/pdf.html' | relative_url }}?f=CompMatSci_2025.pdf">PDF</a>
 </p>
 </div>
 </details>
@@ -72,7 +72,7 @@ permalink: /research.html
 <img src="{{ '/ihmtc.PNG' | relative_url }}" alt="Key figure from the 2023 IHMTC conference paper on ThO₂" loading="lazy">
 <p class="project-links">
 <a href="https://doi.org/10.1615/ihmtc-2023.340" target="_blank" rel="noopener noreferrer">DOI</a>
-<a href="{{ '/IHMTC_2023_final.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+<a href="{{ '/pdf.html' | relative_url }}?f=IHMTC_2023_final.pdf">PDF</a>
 <a href="https://ishmtdigitallibrary.com/conferences/1654896405e56590,4869f8107409fb40,0a91fd4e3534321c.html" target="_blank" rel="noopener noreferrer">Conference page</a>
 </p>
 </div>
@@ -112,7 +112,7 @@ permalink: /research.html
 <p>A first-principles study of lattice thermal transport in the tetragonal chalcogenides Tl₂CdSnTe₄, Tl₂CdGeTe₄ and Tl₂HgSnSe₄. Their ultralow thermal conductivity originates from pronounced rattling of Tl atoms, which localizes low-frequency vibrational modes and strongly suppresses heat-carrying acoustic phonons. Combining heavy-atom rattling, strain and compositional tuning is shown to be an effective route to phonon engineering in this class of materials.</p>
 <p class="project-links">
 <a href="https://doi.org/10.1103/wh1q-59bc" target="_blank" rel="noopener noreferrer">DOI</a>
-<a href="{{ '/prb-2026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+<a href="{{ '/pdf.html' | relative_url }}?f=prb-2026.pdf">PDF</a>
 </p>
 </div>
 </details>
@@ -153,7 +153,7 @@ permalink: /research.html
 <p>A tutorial-style review of the higher-order developments in lattice dynamics theory used with the Boltzmann transport equation to describe heat transport in periodic semiconducting solids. It explains why the lowest-order theory (three-phonon scattering only, with atoms sampled around static equilibrium positions) can fail, presents prominent success cases and recommendations for different material systems, and discusses data-driven ways to accelerate these demanding calculations.</p>
 <p class="project-links">
 <a href="https://arxiv.org/abs/2505.23307" target="_blank" rel="noopener noreferrer">arXiv</a>
-<a href="{{ '/JIISC_2025.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+<a href="{{ '/pdf.html' | relative_url }}?f=JIISC_2025.pdf">PDF</a>
 </p>
 </div>
 </details>
