@@ -41,15 +41,6 @@
     {% endif %}
   </head>
 
-  <script>
-    document.querySelectorAll('a[href^="http"]').forEach(function (a) {
-      if (a.hostname !== location.hostname) {
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-      }
-    });
-  </script>
-  
   <body>
     <a id="skip-to-content" href="#content">Skip to the content.</a>
 
@@ -157,5 +148,14 @@
         <p class="site-footer-updated">Last updated {{ site.time | date: "%B %Y" }}</p>
       </div>
     </footer>
+    <script>
+      // Open links to other sites in a new tab.
+      document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+        if (a.hostname !== location.hostname) {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
+      });
+    </script>
   </body>
 </html>
