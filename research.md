@@ -152,7 +152,6 @@ permalink: /research.html
 <div class="project-body">
 <p>A tutorial-style review of the higher-order developments in lattice dynamics theory used with the Boltzmann transport equation to describe heat transport in periodic semiconducting solids. It explains why the lowest-order theory (three-phonon scattering only, with atoms sampled around static equilibrium positions) can fail, presents prominent success cases and recommendations for different material systems, and discusses data-driven ways to accelerate these demanding calculations.</p>
 <p class="project-links">
-<a href="https://arxiv.org/abs/2505.23307" target="_blank" rel="noopener noreferrer">arXiv</a>
 <a href="{{ '/pdf.html' | relative_url }}?f=JIISC_2025.pdf">PDF</a>
 </p>
 </div>
