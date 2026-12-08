@@ -1,7 +1,7 @@
 # _data/publications.yml
 # One entry per paper. Keep entries newest-first within each type.
 # type: journal | conference | preparation
-# Optional fields: authors, venue, year, doi, arxiv, pdf, note, status
+# Optional fields: authors, venue, year, doi, pdf, note, status
 # Any field left empty (or removed) is simply not shown on the page.
 # Source: Google Scholar profile (author list order as shown there).
 # Fill in every "TODO" before publishing.
@@ -45,7 +45,6 @@
   venue: "Journal of the Indian Institute of Science, 1–24"
   year: 2025
   note: "Tutorial review"
-  arxiv: "2505.23307"
   pdf: "/JIISC_2025.pdf"
   doi: ""   # TODO: add the journal DOI if you have it
 
@@ -58,4 +57,3 @@
   year: 2023
   doi: "10.1615/ihmtc-2023.340"
   pdf: "/IHMTC_2023_final.pdf"
-
