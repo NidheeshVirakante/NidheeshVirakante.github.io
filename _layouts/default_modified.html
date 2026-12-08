@@ -157,5 +157,24 @@
         }
       });
     </script>
+
+    <script>
+      // Accordion: opening one project card closes the others on the page.
+      (function () {
+        var cards = document.querySelectorAll('details.project');
+        cards.forEach(function (d) {
+          d.addEventListener('toggle', function () {
+            if (!d.open) return;
+            cards.forEach(function (o) { if (o !== d) o.open = false; });
+            // Closing cards above can push the opened one out of view: bring it back.
+            var top = d.getBoundingClientRect().top;
+            if (top < 70) {
+              d.style.scrollMarginTop = '4rem';
+              d.scrollIntoView({ block: 'start', behavior: 'smooth' });
+            }
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
